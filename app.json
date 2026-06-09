@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "highliving-mobile",
+    "name": "Highliving",
     "slug": "highliving-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/highliving-logo.png",
     "scheme": "highlivingmobile",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -33,7 +33,7 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#1E0F35",
           "dark": {
             "backgroundColor": "#000000"
           }
