@@ -10,7 +10,10 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.northkeysolutions.highliving"
+      "bundleIdentifier": "com.northkeysolutions.highliving",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.northkeysolutions.highliving",
